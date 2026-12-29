@@ -2,13 +2,13 @@
 
 # Hi, I'm Heba Al-Qadasi 👋
 
-### Full Stack Developer | Laravel & Flutter | Web & Mobile Applications
+### Full Stack Developer | Laravel & Flutter
 
 I build responsive web and mobile applications with a focus on clean architecture, thoughtful design, and practical user experiences.
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php,laravel,mysql,dart,flutter,git,github,vscode" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php,laravel,mysql,dart,flutter,git,github,vscode" width="650" alt="Tech Stack" />
 
 </div>
 
@@ -26,7 +26,7 @@ A bilingual developer portfolio with a custom dashboard for managing projects, s
 
 **Tech Stack:** Laravel, PHP, MySQL, Blade, JavaScript
 
-[View Repository](https://github.com/hebaalqadasi/heba-portfolio)
+[View Repository](https://github.com/hebaalqadasi/heba-portfolio) · [Live Demo](https://hebaalqadasi.freedev.app)
 
 </td>
 
@@ -50,11 +50,14 @@ An offline mobile application featuring 100 literary quotes delivered through an
 
 ### Let's Connect
 
+<a href="https://hebaalqadasi.freedev.app">
+  <img src="https://img.shields.io/badge/Portfolio-6F2DBD?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
 <a href="mailto:hebaalqadasi01@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-6F2DBD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-6F2DBD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://www.linkedin.com/in/heba-al-qadasi/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-6F2DBD?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-6F2DBD?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 </div>
