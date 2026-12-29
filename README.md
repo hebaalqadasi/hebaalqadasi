@@ -4,7 +4,7 @@
 
 ### Full Stack Developer | Laravel & Flutter | Web & Mobile Applications
 
-Full Stack Developer focused on building practical, responsive, and well-structured web and mobile applications.
+I build responsive web and mobile applications with a focus on clean architecture, thoughtful design, and practical user experiences.
 
 <br>
 
@@ -20,21 +20,25 @@ Full Stack Developer focused on building practical, responsive, and well-structu
 <tr>
 <td width="50%" valign="top">
 
-### 🛍️ Heba Store
+### 💻 Personal Portfolio
 
-Responsive fashion e-commerce front-end with product filtering, wishlist, cart, checkout, dashboard, and dark mode.
+A bilingual developer portfolio with a custom dashboard for managing projects, skills, certificates, and contact messages.
 
-[View Repository](https://github.com/hebaalqadasi/Heba_Store_Project)
+**Tech Stack:** Laravel, PHP, MySQL, Blade, JavaScript
+
+[View Repository](https://github.com/hebaalqadasi/heba-portfolio)
 
 </td>
 
 <td width="50%" valign="top">
 
-### 👜 Lozan Bags
+### 💌 Dearly
 
-Responsive Arabic RTL landing page with product categories, filtering, mobile design, and WhatsApp integration.
+An offline mobile application featuring 100 literary quotes delivered through animated letters and interactive envelopes.
 
-[View Repository](https://github.com/hebaalqadasi/lozan-bags-landing-page)
+**Tech Stack:** Flutter, Dart, JSON
+
+[View Repository](https://github.com/hebaalqadasi/CodeAlpha_RandomQuoteGenerator) · [Download APK](https://github.com/hebaalqadasi/CodeAlpha_RandomQuoteGenerator/releases/download/v1.0.0/Dearly-v1.0.0.apk)
 
 </td>
 </tr>
@@ -44,8 +48,13 @@ Responsive Arabic RTL landing page with product categories, filtering, mobile de
 
 <div align="center">
 
+### Let's Connect
+
 <a href="mailto:hebaalqadasi01@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact_Me-6F2DBD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://www.linkedin.com/in/heba-al-qadasi/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-6F2DBD?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 </div>
